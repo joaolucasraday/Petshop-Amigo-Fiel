@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>PetShop Amigo Fiel</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+    
+    <header>
+        <h1>PetShop Amigo Fiel</h1>
+        <p>Cuidando do seu pet com carinho</p>
+    </header>
+
+    <!-- Linha horizontal para separar áreas do site -->
+    <hr>
+
+    <!-- Menu de navegação -->
+    <!-- Usado para criar links de navegação -->
+    <nav>
+        <ul>
+            <!-- Cada li é um item do menu -->
+            <!-- Os links apontam para seções da própria página -->
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#produtos">Produtos</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <hr>
+
+    <!-- Seção de serviços -->
+    <!-- id permite criar navegação interna -->
+    <section id="servicos">
+        <h2>Serviços</h2>
+
+        <!-- article representa um conteúdo independente -->
+        <!-- Aqui, um serviço do petshop -->
+        <article>
+            <h3>Banho e Tosa</h3>
+
+            <!-- Imagem local do serviço -->
+            <!-- src indica o caminho da imagem -->
+            <!-- alt descreve a imagem (acessibilidade) -->
+            <img src="imagens/banho.png" alt="Serviço de banho e tosa">
+
+            <!-- Descrição do serviço -->
+            <p>
+                Serviço completo de higiene para cães e gatos.
+            </p>
+
+            <!-- strong destaca informações importantes -->
+            <p><strong>Valor:</strong> R$ 80,00</p>
+        </article>
+
+        <!-- Outro serviço -->
+        <article>
+            <h3>Consulta Veterinária</h3>
+            <img src="imagens/consulta.png" alt="Consulta veterinária">
+            <p>
+                Atendimento com profissionais especializados.
+            </p>
+            <p><strong>Valor:</strong> R$ 120,00</p>
+        </article>
+    </section>
+
+    <hr>
+
+    <!-- Seção de produtos -->
+    <section id="produtos">
+        <h2>Produtos</h2>
+
+        <!-- Produto 1 -->
+        <article>
+            <h3>Ração Premium</h3>
+            <img src="imagens/racao.png" alt="Ração para cães">
+            <p>
+                Ração nutritiva para todas as fases do seu pet.
+            </p>
+            <p><strong>Preço:</strong> R$ 150,00</p>
+        </article>
+
+        <!-- Produto 2 -->
+        <article>
+            <h3>Brinquedo para Pets</h3>
+            <img src="imagens/brinquedo.png" alt="Brinquedo para cachorro">
+            <p>
+                Ideal para diversão e bem-estar do seu pet.
+            </p>
+            <p><strong>Preço:</strong> R$ 35,00</p>
+        </article>
+    </section>
+
+    <hr>
+
+    <!-- Seção de contato -->
+    <section id="contato">
+        <h2>Contato</h2>
+
+        <!-- Formulário HTML -->
+        <!-- Usado para enviar dados do usuário -->
+        <form>
+            <!-- label identifica o campo -->
+            <label>Nome:</label><br>
+            <input type="text"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email"><br><br>
+
+            <label>Mensagem:</label><br>
+            <textarea></textarea><br><br>
+
+            <!-- Botão de envio -->
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- Rodapé da página -->
+    <!-- Geralmente contém informações finais -->
+    <footer>
+        <p>© 2026 - PetShop Amigo Fiel</p>
+    </footer>
+
+</body>
+</html>
