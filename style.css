@@ -14,16 +14,18 @@ header {
 
 
 header h1 {
-    margin: 0; 
+    margin: 0;
+    font-size: 3em; 
 }
 
 .title h2{
     background-color: #4CAF50;
-    padding: 10px;
+    padding: 15px;
     color: white;
     text-align: center;
     margin-top: 20;
     margin-bottom: 0;
+    font-size: 2em;
 }
 
 .produtodiv{
@@ -32,21 +34,21 @@ header h1 {
     background-color: white;
     display: flex;
     justify-content: space-between;
-    height: 300px;
+    height: 690px;
 }
 
 .itembox p {
-    font-size: 0.6em;
+    font-size: 1.3em;
     color: rgb(48, 48, 48);
 }
 
 .itembox h3{
-    font-size: 1em;
+    font-size: 1.8em;
 }
 
 .itembox{
-    margin-left: 20px;
-    margin-right: 20px;
+    margin-left: 60px;
+    margin-right: 60px;
     text-align: center;
 }
 
@@ -58,10 +60,11 @@ header h1 {
     background-color: #4CAF50;
     color: white;
     text-decoration: none;
-    padding: 5px 10px;
+    padding: 8px 14px;
     border-radius: 10px;
     display: inline-block;    
     transition: transform 0.3s;
+    font-size: 2em;
 }
 
 .itembox a:hover {
@@ -70,8 +73,8 @@ header h1 {
 
 
 img {
-    width: 150px;
-    height: 150px;
+    width: 400px;
+    height: 400px;
 }
 
 footer{
@@ -83,7 +86,7 @@ footer{
 }
 
 footer p{
-    font-size: 0.6em;
+    font-size: 1em;
     font-weight: bold;
 }
 
