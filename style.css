@@ -13,7 +13,7 @@ body {
   cursor: pointer;
   position: absolute;
   top: 7%;
-  right: 25%;
+  left: 3%;
 }
 
 h1,
@@ -126,6 +126,10 @@ article img {
     margin-right: 60px;
   text-align: center;
   flex: 1;
+}
+
+.itembox img {
+  margin: auto;
 }
 
 .itembox h3 {
