@@ -5,6 +5,11 @@ body {
   padding: 20px;
 }
 
+h1{
+  text-align: center;
+  padding: 20px;
+}
+
 .bt-home {
   color: #4caf50;
   background-color: #ffffff;
@@ -14,6 +19,31 @@ body {
   position: absolute;
   top: 7%;
   left: 3%;
+}
+
+div.edit{
+  display: flex;
+  justify-content: space-around;
+}
+
+div.edit p{
+  cursor: pointer;
+}
+
+div.edit p:hover{
+  text-decoration: underline;
+}
+
+#add{
+  color: green;
+  margin-left: 100px;
+}
+#editar{
+  color: #777;
+}
+#remove{
+  color: red;
+  margin-right: 100px;
 }
 
 h1,
